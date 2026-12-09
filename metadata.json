@@ -1,0 +1,6 @@
+{
+  "name": "University Schedule Management System",
+  "description": "A comprehensive University Schedule Management System with interactive timetable scheduling, conflict detection, academic entity CRUD management, reports, and official Khmer PDF timetable generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
